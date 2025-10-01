@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.7.34024.191
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BetterHorseRaces", "BetterHorseRaces\BetterHorseRaces.csproj", "{5F98F986-090C-4BAF-B663-1D3ED7EFD914}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HorsesBettingGame", "HorsesBettingGame\HorsesBettingGame.csproj", "{D99C14CA-B70C-4D33-AAC6-3726655B0E41}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5F98F986-090C-4BAF-B663-1D3ED7EFD914}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5F98F986-090C-4BAF-B663-1D3ED7EFD914}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5F98F986-090C-4BAF-B663-1D3ED7EFD914}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5F98F986-090C-4BAF-B663-1D3ED7EFD914}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D99C14CA-B70C-4D33-AAC6-3726655B0E41}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D99C14CA-B70C-4D33-AAC6-3726655B0E41}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D99C14CA-B70C-4D33-AAC6-3726655B0E41}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D99C14CA-B70C-4D33-AAC6-3726655B0E41}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0CABE955-849E-4CCC-BABA-168D0BC0E198}
+	EndGlobalSection
+EndGlobal
